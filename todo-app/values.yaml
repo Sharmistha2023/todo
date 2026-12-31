@@ -1,0 +1,30 @@
+replicaCount: 1
+
+image:
+  repository: ghcr.io/sharmistha2023/todo
+  tag: ""
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 8080
+
+# Hostname for the HTTPRoute. "*" or empty means match any host.
+hostname: "*"
+
+# Auto-provisioned by DKubeX (declared in `dependencies`). The platform creates an
+# app-specific database and user and injects the connection string here.
+postgres:
+  db_url: ""
+
+# Key the gateway signs X-Auth-Request-* headers with for this app (the "gateway
+# token" contract, dkubeio/dkubex#1067). Generated if unset; see templates/secret.yaml.
+gatewayToken: ""
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi

@@ -1,0 +1,13 @@
+.venv/
+venv/
+pgdata/
+debs/
+.env
+.env.example
+.dkubex-app.env
+*.pyc
+__pycache__/
+docs/
+Dockerfile
+.dockerignore
+README.md

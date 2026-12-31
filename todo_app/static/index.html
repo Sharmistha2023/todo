@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo</title>
+  <link rel="icon" href="__BASE__/static/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="__BASE__/static/style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Todo</h1>
+    <div id="user" class="user" data-user="__USER__"></div>
+    <form id="todo-form" autocomplete="off">
+      <input id="todo-input" type="text" placeholder="Add a task…" required>
+      <button type="submit">Add</button>
+    </form>
+    <ul id="todo-list"></ul>
+    <p id="status" class="status"></p>
+  </main>
+  <script src="__BASE__/static/app.js"></script>
+</body>
+</html>
