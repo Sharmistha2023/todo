@@ -1,0 +1,41 @@
+apiVersion: v1
+entries:
+  todo:
+  - annotations:
+      dkubex: |
+        url: "/todo"
+        displayName: Todo
+        icon: "https://raw.githubusercontent.com/Sharmistha2023/todo/main/todo-app/assets/icon.svg"
+        docs: "https://dkubeio.github.io/docs-site/components/todo/"
+        images:
+          - "https://raw.githubusercontent.com/Sharmistha2023/todo/main/todo-app/assets/screenshot-1.png"
+        description: "A small todo list backed by PostgreSQL."
+        categories:
+          - "Other"
+        roles:
+          - "admin"
+          - "user"
+        resources:
+          cpu:
+            min: "100m"
+            recommended: "250m"
+          memory:
+            min: "128Mi"
+            recommended: "256Mi"
+        dependencies:
+          - postgres
+        routing:
+          type: basepath
+        timeout: "10m"
+        serviceName: todo
+    apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-31T08:10:34.616790975Z"
+    description: A small todo list backed by PostgreSQL.
+    digest: 7979e9d6067be01a8112260b83ee410e5447bd012c438f39e57a273ae6681a3c
+    name: todo
+    type: application
+    urls:
+    - https://Sharmistha2023.github.io/todo/charts/todo-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-31T08:10:34.616464029Z"
